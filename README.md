@@ -35,8 +35,8 @@ Make sure you have [Node.js](https://nodejs.org/) installed on your machine.
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/your-username/your-repo-name.git
-   cd your-repo-name
+   git clone https://github.com/Usmansarwar13/ecommerce-fullstack-design.git
+   cd ecommerce-fullstack-design
    ```
 
 2. **Run the project instantly (Windows)**
